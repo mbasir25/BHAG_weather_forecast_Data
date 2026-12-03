@@ -25645,5 +25645,52 @@
         "2026-12-09": {
             "10 metre wind speed(ms**-1)": 0.803
         }
+    },
+    "2026-12-03": {
+        "2026-12-03": {
+            "Maximum temperature(K)": 287.403,
+            "Minimum temperature(K)": 278.924,
+            "PoP(%)": 4.834,
+            "10 metre wind speed(ms**-1)": 2.925
+        },
+        "2026-12-04": {
+            "Maximum temperature(K)": 289.826,
+            "Minimum temperature(K)": 281.888,
+            "PoP(%)": 89.573,
+            "10 metre wind speed(ms**-1)": 5.051
+        },
+        "2026-12-05": {
+            "Maximum temperature(K)": 288.354,
+            "Minimum temperature(K)": 281.953,
+            "PoP(%)": 4.219,
+            "10 metre wind speed(ms**-1)": 1.252
+        },
+        "2026-12-06": {
+            "10 metre wind speed(ms**-1)": 4.516,
+            "Maximum temperature(K)": 287.644,
+            "Minimum temperature(K)": 281.167,
+            "PoP(%)": 98.837
+        },
+        "2026-12-07": {
+            "Maximum temperature(K)": 281.168,
+            "Minimum temperature(K)": 277.761,
+            "PoP(%)": 27.511,
+            "10 metre wind speed(ms**-1)": 6.599
+        },
+        "2026-12-08": {
+            "Maximum temperature(K)": 279.026,
+            "Minimum temperature(K)": 271.092,
+            "PoP(%)": 0.888,
+            "10 metre wind speed(ms**-1)": 1.753
+        },
+        "2026-12-09": {
+            "Maximum temperature(K)": 279.983,
+            "Minimum temperature(K)": 269.999,
+            "PoP(%)": 3.327,
+            "10 metre wind speed(ms**-1)": 1.938
+        },
+        "2026-12-10": {
+            "10 metre wind speed(ms**-1)": 0.737
+        }
     }
 }
